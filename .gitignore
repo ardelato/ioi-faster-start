@@ -1,0 +1,4 @@
+dist/
+*.dll
+*.lib
+*.pdb
